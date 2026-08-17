@@ -1,3 +1,13 @@
+## @takumi-rs/core@2.10.1
+
+### Store `calc()` as its non-zero terms
+
+`Length` shrinks from 84 to 20 bytes, and a computed style from 5.9KB to 2.3KB. A `calc()` expression mixing more than four distinct units now fails to parse.
+
+### Share custom property maps across nodes
+
+`ComputedStyle::custom_properties` and `registered_custom_properties` are now `Arc`-shared, so inheriting them no longer copies the maps per node.
+
 ## @takumi-rs/core@2.10.0
 
 ### Update the font stack
